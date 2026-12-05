@@ -1,0 +1,86 @@
+.hud {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px calc(10px + var(--safe-bottom));
+  background: linear-gradient(0deg, rgba(40, 8, 20, 0.55), transparent);
+}
+
+.hud-progress {
+  display: flex;
+  gap: 5px;
+  width: min(560px, 92vw);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hud-progress li {
+  flex: 1;
+}
+
+.hud-seg {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 22px; /* generous tap target, thin visible bar */
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.hud-seg::before,
+.hud-seg-fill {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 3px;
+  margin-top: -1.5px;
+  border-radius: 3px;
+}
+
+.hud-seg::before {
+  background: rgba(255, 240, 220, 0.35);
+}
+
+.hud-seg-fill {
+  background: linear-gradient(90deg, var(--gold-light), #fff3d6);
+  transform-origin: left;
+}
+
+.hud-buttons {
+  display: flex;
+  gap: 6px;
+}
+
+.hud-btn {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(236, 208, 143, 0.55);
+  color: #fff4e0;
+  background: rgba(60, 14, 28, 0.4);
+  backdrop-filter: blur(6px);
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.hud-btn:hover:not(:disabled) {
+  background: rgba(60, 14, 28, 0.65);
+}
+
+.hud-btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}

@@ -1,0 +1,134 @@
+{
+  "generatedBy": "npm run art",
+  "scenes": {
+    "approach": {
+      "w": 2160,
+      "h": 1212,
+      "land": "assets/backgrounds/approach-land.webp",
+      "port": "assets/backgrounds/approach-port.webp",
+      "crop": [0.2800925925925926, 0.7199074074074074]
+    },
+    "doors": {
+      "w": 2216,
+      "h": 1212,
+      "land": "assets/backgrounds/doors-land.webp",
+      "port": "assets/backgrounds/doors-port.webp",
+      "crop": [0.27978339350180503, 0.720216606498195]
+    },
+    "blessing": {
+      "w": 2168,
+      "h": 1212,
+      "land": "assets/backgrounds/blessing-land.webp",
+      "port": "assets/backgrounds/blessing-port.webp",
+      "crop": [0.5, 0.9400369003690037]
+    },
+    "invitation": {
+      "w": 2160,
+      "h": 1164,
+      "land": "assets/backgrounds/invitation-land.webp",
+      "port": "assets/backgrounds/invitation-port.webp",
+      "crop": [0.2800925925925926, 0.7199074074074074]
+    },
+    "vows": {
+      "w": 2216,
+      "h": 1164,
+      "land": "assets/backgrounds/vows-land.webp",
+      "port": "assets/backgrounds/vows-port.webp",
+      "crop": [0.27978339350180503, 0.720216606498195]
+    },
+    "celebrations": {
+      "w": 2168,
+      "h": 1164,
+      "land": "assets/backgrounds/celebrations-land.webp",
+      "port": "assets/backgrounds/celebrations-port.webp",
+      "crop": [0.27998154981549817, 0.7200184501845018]
+    },
+    "saveTheDate": {
+      "w": 2160,
+      "h": 1260,
+      "land": "assets/backgrounds/saveTheDate-land.webp",
+      "port": "assets/backgrounds/saveTheDate-port.webp",
+      "crop": [0.2199074074074074, 0.6601851851851852]
+    },
+    "venue": {
+      "w": 2216,
+      "h": 1260,
+      "land": "assets/backgrounds/venue-land.webp",
+      "port": "assets/backgrounds/venue-port.webp",
+      "crop": [0.25, 0.6899819494584838]
+    },
+    "closing": {
+      "w": 2168,
+      "h": 1260,
+      "land": "assets/backgrounds/closing-land.webp",
+      "port": "assets/backgrounds/closing-port.webp",
+      "crop": [0.44003690036900367, 0.8800738007380073]
+    }
+  },
+  "sprites": {
+    "doorLeft": {
+      "src": "assets/sprites/doorLeft.webp",
+      "w": 632,
+      "h": 1212,
+      "box": [21.5, 0, 50, 100]
+    },
+    "doorRight": {
+      "src": "assets/sprites/doorRight.webp",
+      "w": 632,
+      "h": 1212,
+      "box": [50, 0, 78.5, 100]
+    },
+    "elephantLeft": {
+      "src": "assets/sprites/elephantLeft.webp",
+      "w": 475,
+      "h": 343,
+      "box": [2, 68, 24, 97.5]
+    },
+    "elephantRight": {
+      "src": "assets/sprites/elephantRight.webp",
+      "w": 475,
+      "h": 343,
+      "box": [76, 68, 98, 97.5]
+    },
+    "flowersLeft": {
+      "src": "assets/sprites/flowersLeft.webp",
+      "w": 302,
+      "h": 466,
+      "box": [0, 0, 14, 40]
+    },
+    "flowersRight": {
+      "src": "assets/sprites/flowersRight.webp",
+      "w": 302,
+      "h": 512,
+      "box": [86, 0, 100, 44]
+    },
+    "bell1": {
+      "src": "assets/sprites/bell1.webp",
+      "w": 125,
+      "h": 271,
+      "box": [17, 34, 22.8, 55.5],
+      "pivotX": 20
+    },
+    "bell2": {
+      "src": "assets/sprites/bell2.webp",
+      "w": 135,
+      "h": 268,
+      "box": [24, 24.8, 30.2, 46],
+      "pivotX": 26.5
+    },
+    "bell3": {
+      "src": "assets/sprites/bell3.webp",
+      "w": 163,
+      "h": 244,
+      "box": [72.3, 25.6, 79.8, 45],
+      "pivotX": 76
+    },
+    "bell4": {
+      "src": "assets/sprites/bell4.webp",
+      "w": 141,
+      "h": 273,
+      "box": [79.8, 33.8, 86.3, 55.5],
+      "pivotX": 83
+    }
+  }
+}

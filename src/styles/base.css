@@ -1,0 +1,234 @@
+:root {
+  --rose: #f3b6b8;
+  --coral: #ee8f7d;
+  --bougainvillea: #c8246b;
+  --maroon: #6e1a2d;
+  --gold: #c9973f;
+  --gold-light: #ecd08f;
+  --ivory: #f7ebdd;
+  --mauve: #8e7fa6;
+  --amber: #ffc877;
+  --ink: #3a0f1a;
+  --font-script: 'Great Vibes', 'Brush Script MT', cursive;
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-caps: 'Cinzel', 'Trajan Pro', Georgia, serif;
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --hud-h: calc(84px + var(--safe-bottom));
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: #2a0d16;
+  color: var(--ivory);
+  font-family: var(--font-serif);
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
+button {
+  font: inherit;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.script {
+  font-family: var(--font-script);
+  font-weight: 400;
+  margin: 0;
+  line-height: 1.15;
+}
+
+.serif {
+  font-family: var(--font-serif);
+}
+
+.caps {
+  font-family: var(--font-caps);
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
+}
+
+.word {
+  display: inline-block;
+  will-change: transform, opacity;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  min-height: 48px;
+  padding: 0.7em 1.8em;
+  border-radius: 999px;
+  font-family: var(--font-caps);
+  font-size: 0.85rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease;
+}
+
+.btn:focus-visible,
+.hud-btn:focus-visible,
+.hud-seg:focus-visible {
+  outline: 2px solid var(--gold-light);
+  outline-offset: 3px;
+}
+
+.btn--gold {
+  color: #3a1608;
+  border: 1px solid #f6dc9c;
+  background: linear-gradient(180deg, #f6dc9c 0%, #d9a94c 55%, #b8812c 100%);
+  box-shadow:
+    0 6px 22px rgba(120, 40, 10, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+.btn--gold:hover {
+  transform: translateY(-1px);
+  box-shadow:
+    0 10px 28px rgba(120, 40, 10, 0.45),
+    0 0 24px rgba(255, 210, 140, 0.45);
+}
+
+.btn--ghost {
+  color: var(--ivory);
+  border: 1px solid rgba(236, 208, 143, 0.75);
+  background: rgba(60, 14, 28, 0.35);
+  backdrop-filter: blur(6px);
+}
+
+.btn--ghost:hover {
+  background: rgba(60, 14, 28, 0.55);
+}
+
+/* Intro / loading */
+.intro {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  text-align: center;
+  background:
+    radial-gradient(ellipse at 50% 35%, rgba(255, 200, 140, 0.35), transparent 60%),
+    radial-gradient(ellipse at 50% 110%, rgba(200, 36, 107, 0.45), transparent 60%),
+    linear-gradient(170deg, #f1a9a6 0%, #c9677a 40%, #6e1a2d 100%);
+}
+
+.intro-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  max-width: 48rem;
+}
+
+.intro-emblem {
+  width: 96px;
+  color: var(--gold-light);
+  filter: drop-shadow(0 0 10px rgba(255, 210, 140, 0.6));
+}
+
+.intro-label {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #fff1dc;
+}
+
+.intro-names {
+  font-size: clamp(2.8rem, 10vw, 5.2rem);
+  color: #fff6e8;
+  text-shadow: 0 2px 18px rgba(110, 26, 45, 0.6);
+}
+
+.amp {
+  color: var(--gold-light);
+}
+
+.intro-action {
+  min-height: 72px;
+  display: grid;
+  place-items: center;
+  margin-top: 10px;
+}
+
+.loader {
+  display: grid;
+  gap: 10px;
+  justify-items: center;
+}
+
+.loader-bar {
+  width: min(260px, 70vw);
+  height: 3px;
+  border-radius: 3px;
+  background: rgba(255, 240, 220, 0.25);
+  overflow: hidden;
+}
+
+.loader-bar span {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, var(--gold-light), #fff3d6);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+
+.loader-text,
+.intro-hint {
+  margin: 0;
+  font-size: 1rem;
+  font-style: italic;
+  color: rgba(255, 241, 220, 0.85);
+}
+
+.intro-hint {
+  font-size: 0.9rem;
+  opacity: 0.75;
+}
+
+/* Error fallback */
+.fallback {
+  height: 100%;
+  display: grid;
+  place-content: center;
+  gap: 12px;
+  text-align: center;
+  padding: 24px;
+  background: linear-gradient(170deg, #f1a9a6, #6e1a2d);
+}
+
+.fallback h1 {
+  font-size: 3.2rem;
+}
